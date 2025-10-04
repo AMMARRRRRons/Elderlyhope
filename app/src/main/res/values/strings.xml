@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ElderlyHope</string>
+
+    <!-- Task options -->
+    <string-array name="task_array">
+        <item>Select Task</item>
+        <item>Quran Recitation</item>
+        <item>Cleaning</item>
+        <item>Accompanying</item>
+        <item>Music</item>
+        <item>Gardening</item>
+    </string-array>
+</resources>

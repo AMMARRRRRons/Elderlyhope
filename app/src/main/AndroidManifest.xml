@@ -1,0 +1,37 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="tn.isilan.elderlyhope">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="ElderlyHope"
+        android:theme="@style/Theme.AppCompat.Light">
+
+        <!-- Main activity declaration -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Other activity declarations -->
+        <activity android:name=".VolunteerLoginActivity" android:exported="false" />
+        <activity android:name=".ElderlyHouseSelectionActivity" android:exported="false" />
+        <activity android:name=".VolunteerTaskSelectionActivity" android:exported="false" />
+        <activity android:name=".StaffTaskUpdateActivity" android:exported="false" />
+
+        <!-- Declare VolunteerPersonalInfoActivity -->
+        <activity android:name=".VolunteerPersonalInfoActivity" android:exported="false" />
+
+        <!-- Declare VolunteerListActivity -->
+        <activity android:name=".VolunteerListActivity" android:exported="false" />
+
+        <!-- Declare StaffLoginActivity -->
+        <activity android:name=".StaffLoginActivity" android:exported="false" />
+
+    </application>
+
+</manifest>
